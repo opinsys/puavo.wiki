@@ -19,7 +19,7 @@ Tags can be set via Puavo device settings to all device types other than boot se
 
 | Tag 	                                        | Functionality |
 | ----------------------------------------------|---------------|
-| noaccel                                       | Disables graphics card 2D acceleration. Meant to be used with Epatec etc-3800 thin client which has some stability issues with Wine (Windows applications). |
+| noaccel                                       | Disables graphics card 2D acceleration. Meant to be used with Epatec etc-3800 thin client that have stability issues with e.g. Wine (Windows applications). |
 | txpower:value                                 | value=0-20. Set WiFi base stations transmit power on all frequencies.  |
 | txpower5:arvo                                 | value=0-20. Set WiFi base stations transmit power on 5Ghz frequencies.     |
 | autopilot:stress:username:password	        | Set device to login automatically with a specified user account into a stress test mode |
