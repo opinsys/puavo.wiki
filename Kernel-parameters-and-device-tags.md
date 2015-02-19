@@ -1,8 +1,8 @@
 ## Kernel-parameters
 
-The following kernel-parameters are found to be useful with certain netboot devices or laptops. The are usually used to fix device specific problems or to add debug functionality.
+The following kernel-parameters are found to be useful with certain netboot devices or laptops. They are usually used to fix device specific problems or to add debug functionality.
 
-Kernel parameters can be set via Puavo device settings to all device types other than boot servers.
+Kernel parameters can be set via Puavo device settings to all device types other than ``bootserver``s.
 
 | Kernel parameter                |	Device model      |	  Functionality                                               |
 | --------------------------------|-----------------------| ------------------------------------------------------------------|
