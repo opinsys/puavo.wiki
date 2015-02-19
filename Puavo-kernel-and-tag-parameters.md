@@ -21,7 +21,7 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ----------------------------------------------|---------------|
 | noaccel                                       | Disables graphics card 2D acceleration. Meant to be used with Epatec etc-3800 thin client that have stability issues with e.g. Wine (Windows applications). |
 | txpower:value                                 | value=0-20. Set WiFi base station transmit power on all frequencies.  |
-| txpower5:arvo                                 | value=0-20. Set WiFi base station transmit power on 5Ghz frequencies.     |
+| txpower5:value                                | value=0-20. Set WiFi base station transmit power on 5Ghz frequencies.     |
 | autopilot:stress:username:password	        | Set device to login automatically with a specified user account into a stress test mode |
 | autopilot:smoke:username:password	        | Set device to login automatically with a specified user account into a smoke test mode    |
 | imagedownload-rate-limit:[0-9]+k	        | Set the device image download rate (rdiff-file) when updating the system versio on a laptop or a WiFi Base Station. Example: "imagedownload-rate-limit:5000k" 5000kbytes/s |
