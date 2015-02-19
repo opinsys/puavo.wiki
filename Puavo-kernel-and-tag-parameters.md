@@ -17,29 +17,29 @@ Kernel parameters can be set via Puavo device settings to all device types other
 
 Tags can be set via Puavo device settings to all device types other than boot servers. You can also set tags to all the devices under one school by editing the school settings.
 
-| Tag 	                                        | Functionality |
-| ----------------------------------------------|---------------|
-| noaccel                                       | Disables graphics card 2D acceleration. Meant to be used with Epatec etc-3800 thin client that have stability issues with e.g. Wine (Windows applications). |
-| txpower:value                                 | value=0-20. Set WiFi base station transmit power on all frequencies.  |
-| txpower5:value                                | value=0-20. Set WiFi base station transmit power on 5Ghz frequencies.     |
-| autopilot:stress:username:password	        | Set device to login automatically with a specified user account into a stress test mode |
-| autopilot:smoke:username:password	        | Set device to login automatically with a specified user account into a smoke test mode    |
-| imagedownload-rate-limit:[0-9]+k	        | Set the device image download rate (rdiff-file) when updating the system versio on a laptop or a WiFi Base Station. Example: "imagedownload-rate-limit:5000k" 5000kbytes/s |
-| enable_webmenu_feedback                       | Activate feedback form to the Log out screen on desktop  |
-| metacity_compositing	                        | Activate Metacity compositing (Enables transparency on e.g. Open Sankore)  |
-| disable-acpi-wakeup                           | Turn of Acpi wakeups (fixes issues such as computer turning on randomly e.g. HP Elitebook 820)  |
-| no-disable-acpi-wakeup                        | Opposite behaviour to the no-disable-acpi-wakeup tag | 
-| intel-backlight                               | käyttää X:n jotain erillistä tapaa säätää taustavalon kirkkautta, jos acpin kautta toimiva normitapa ei toimi huonon acpin takia  |
-| no-intel-backlight                            | | 
-| use_sharedir_mounts	                        | Mount homedir and shared folders from the boot server to the laptop. |
-| no_sharedir_mounts	                        | Do not mount homedir and shared folders from the bootserver to the laptop. |
-| no_use_remotemounts | Do not mount homedir and shared folders from the bootserver to the laptop. Only in images after 29.1.2015 |
-| use_remotemounts | Mount homedir and shared folders from the boot server to the laptop. Even if "no_use_remotemounts" is defined, only in images after 29.1.2015 | 
-| greeter_background_mode:random                | Set random login screen wallpaper from the folder /usr/share/backgrounds/puavo-greeter |
-| greeter_background_mode:dynamic               | Set dynamic login screen wallpaper defined by the tag greeter_background |
-| greeter_background:FILEPATH                   | Set path to wallpaper folder (inside the folder /usr/share/backgrouds/puavo-greeter) |
-| greeter_background_random_subdir:DIRPATH	| Set path to the folder with wallpaper images to be shown randomly. DIRPATH is a path under the folder /usr/share/backgrounds/puavo-greeter.  |
-| force_puavo_xrandr	                        | Forces the xrandr display settings set to the specific device. This will prevent gnome-settings-daemon from operation.   |
-| no_force_puavo_xrandr	                        | Opposite behaviour to the tag "force_puavo_xrandr". |
-| jetpipe	                                | Enables activating jetpipe on all the device types (normally this is active only on fat clients and thin clients) |
-| infotv | Device boots as a digital signage screen |
+| Tag 	                                   | Functionality |
+| -----------------------------------------|---------------|
+| noaccel                                  | Disables graphics card 2D acceleration. Meant to be used with Epatec etc-3800 thin client that have stability issues with e.g. Wine (Windows applications). |
+| txpower:value                            | value=0-20. Set WiFi base station transmit power on all frequencies.  |
+| txpower5:value                           | value=0-20. Set WiFi base station transmit power on 5Ghz frequencies.     |
+| autopilot:stress:username:password	   | Set device to login automatically with a specified user account into a stress test mode |
+| autopilot:smoke:username:password	   | Set device to login automatically with a specified user account into a smoke test mode    |
+| imagedownload-rate-limit:[0-9]+k	   | Set the device image download rate (rdiff-file) when updating the system versio on a laptop or a WiFi Base Station. Example: "imagedownload-rate-limit:5000k" 5000kbytes/s |
+| enable_webmenu_feedback                  | Activate feedback form to the Log out screen on desktop  |
+| metacity_compositing	                   | Activate Metacity compositing (Enables transparency on e.g. Open Sankore)  |
+| disable-acpi-wakeup                      | Turn of Acpi wakeups (fixes issues such as computer turning on randomly e.g. HP Elitebook 820)  |
+| no-disable-acpi-wakeup                   | Opposite behaviour to the no-disable-acpi-wakeup tag | 
+| intel-backlight                          | käyttää X:n jotain erillistä tapaa säätää taustavalon kirkkautta, jos acpin kautta toimiva normitapa ei toimi huonon acpin takia  |
+| no-intel-backlight                       | | 
+| use_sharedir_mounts	                   | Mount homedir and shared folders from the boot server to the laptop. |
+| no_sharedir_mounts	                   | Do not mount homedir and shared folders from the bootserver to the laptop. |
+| no_use_remotemounts                      | Do not mount homedir and shared folders from the bootserver to the laptop. Only in images after 29.1.2015 |
+| use_remotemounts                         | Mount homedir and shared folders from the boot server to the laptop. Even if "no_use_remotemounts" is defined, only in images after 29.1.2015 | 
+| greeter_background_mode:random           | Set random login screen wallpaper from the folder /usr/share/backgrounds/puavo-greeter |
+| greeter_background_mode:dynamic          | Set dynamic login screen wallpaper defined by the tag greeter_background |
+| greeter_background:FILEPATH              | Set path to wallpaper folder (inside the folder /usr/share/backgrouds/puavo-greeter) |
+| greeter_background_random_subdir:DIRPATH | Set path to the folder with wallpaper images to be shown randomly. DIRPATH is a path under the folder /usr/share/backgrounds/puavo-greeter.  |
+| force_puavo_xrandr	                   | Forces the xrandr display settings set to the specific device. This will prevent gnome-settings-daemon from operation.   |
+| no_force_puavo_xrandr	                   | Opposite behaviour to the tag "force_puavo_xrandr". |
+| jetpipe	                           | Enables activating jetpipe on all the device types (normally this is active only on fat clients and thin clients) |
+| infotv                                   | Device boots as a digital signage screen |
