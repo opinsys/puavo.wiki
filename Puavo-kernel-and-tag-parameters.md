@@ -44,3 +44,4 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``infotv``                                   | Device boots as a digital signage screen |
 | ``enable_compiz``                            | Use Compiz as the window manager. |
 | ``disable_compiz``                           | Use the default window manager. Has precedence over ``enable_compiz``. |
+| enable_all_xsessions                           | Enable selecting xsession via lightdm. |
