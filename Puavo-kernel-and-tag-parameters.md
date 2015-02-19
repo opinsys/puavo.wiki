@@ -43,3 +43,5 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | no_force_puavo_xrandr	                   | Opposite behaviour to the tag "force_puavo_xrandr". |
 | jetpipe	                           | Enables activating jetpipe on all the device types (normally this is active only on fat clients and thin clients) |
 | infotv                                   | Device boots as a digital signage screen |
+| enable_compiz                            | Use Compiz as the window manager. |
+| disable_compiz                           | Use the default window manager. Has precedence over ``enable_compiz``. |
