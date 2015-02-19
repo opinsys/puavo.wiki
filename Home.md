@@ -1,5 +1,5 @@
-Welcome to the puavo handbook!
+Welcome to the Puavo handbook!
 
-* Table and descriptions of [[Puavo kernel and tag parameters]]
-* Setting device [[display properties with xrandr|Device display settings with Puavo]]
-* Setting default input/output audio device
+* [[Descriptions of Puavo device tags and kernel parameters | Puavo kernel and tag parameters]]
+* [[HowTo: Manage device display settings|Device display settings with Puavo]]
+* [[HowTo: Manage device audio settings|Setting default input/output audio device]]
