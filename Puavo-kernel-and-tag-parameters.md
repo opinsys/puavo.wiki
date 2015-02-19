@@ -17,8 +17,8 @@ Kernel parameters can be set via Puavo device settings to all device types other
 
 Tags can be set via Puavo device settings to all device types other than boot servers. You can also set tags to all the devices under one school by editing the school settings.
 
-| Tag                                      | Functionality |
-| -----------------------------------------|---------------|
+| Tag                                          | Functionality |
+|----------------------------------------------|----------------|
 | ``noaccel``                                  | Disables graphics card 2D acceleration. Meant to be used with Epatec etc-3800 thin client that have stability issues with e.g. Wine (Windows applications). |
 | ``txpower:VALUE``                            | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for **all** frequencies.  |
 | ``txpower5:VALUE``                           | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for 5GHz frequencies.     |
@@ -44,4 +44,5 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``infotv``                                   | Device boots as a digital signage screen |
 | ``enable_compiz``                            | Use Compiz as the window manager. |
 | ``disable_compiz``                           | Use the default window manager. Has precedence over ``enable_compiz``. |
-| enable_all_xsessions                           | Enable selecting xsession via lightdm. |
+| ``enable_all_xsessions``                     | Enable selecting xsession via lightdm. |
+| ``default_xsession:NAME``                    | Set the default xsession to ``NAME``, which must be the basename of one of the ``.desktop`` files in ``/usr/share/xsessions`` directory. |
