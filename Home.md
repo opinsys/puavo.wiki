@@ -1,5 +1,5 @@
 Welcome to the Puavo handbook!
 
-* [[Device tags and kernel parameters]]
+* [[Kernel parameters and device tags]
 * [[HowTo: Manage device display settings]]
 * [[HowTo: Manage device audio settings]]
