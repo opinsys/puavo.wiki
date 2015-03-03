@@ -6,7 +6,7 @@ Kernel parameters can be set via Puavo device settings to all device types excep
 
 | Kernel parameter                |	Device model      |	  Functionality                                               |
 | --------------------------------|-----------------------| ------------------------------------------------------------------|
-| crashkernel=128M                |    	                  | Activate Kdump-log on fat clients with atleast 2Gb ram.           |
+| crashkernel=128M                |    	      *            | Activate kernel crash dumping over SSH to bootservers. Should only be used on netboot devices with 2GB+ RAM |
 | snd-hda-intel.position_fix=1	  | Epatec etc-2500	  | Fixes audio problems and makes pulseaudio stable.                 |
 | acpi=force via-rhine.avoid_D3=1 | Epatec etc-3800	  | Fixes problems with shutdown and pxe boot after device reboot.    |
 | reboot=b                        | Dell Optiplex 780     | Fixes the problem with software reboot                            |
