@@ -46,3 +46,7 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``disable_compiz``                           | Use the default window manager. Has precedence over ``enable_compiz``. |
 | ``enable_all_xsessions``                     | Enable selecting xsession via lightdm. |
 | ``default_xsession:NAME``                    | Set the default xsession to ``NAME``, which must be the basename of one of the ``.desktop`` files in ``/usr/share/xsessions`` directory. |
+| ``nosuspend``                                | Do not allow suspending a device, no matter what. |
+| ``no_nosuspend``                             | Revert the effect of ``no_suspend``. |
+| ``nolidsuspend``                             | Do not suspend when laptop lid closes.  User can not override this setting. |
+| ``no_nolidsuspend``                          | Revert the effect of ``nolidsuspend``. |
