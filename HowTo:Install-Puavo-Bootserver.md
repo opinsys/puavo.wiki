@@ -54,7 +54,7 @@ This document describes how to install Puavo Bootserver.
          - Puavo VPN gateways, Puavo Backup servers, Puavo Log servers,
            etc.
 
-         - Puavo Image series.
+         - PuavoOS Image series.
 
       1. Update and configure.
 
