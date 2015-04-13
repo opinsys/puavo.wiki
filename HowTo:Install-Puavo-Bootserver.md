@@ -64,7 +64,7 @@ This document describes how to install Puavo Bootserver.
          the end, everything works through the standard Puavo Bootserver
          interface.
 
-         - Install all required pacakges.
+         - Install all required packages.
 
          - Configure with Puppet.
 
