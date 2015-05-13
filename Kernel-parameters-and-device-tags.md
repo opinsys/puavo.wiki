@@ -50,3 +50,5 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``no_nosuspend``                             | Revert the effect of ``no_suspend``. |
 | ``nolidsuspend``                             | Do not suspend when laptop lid closes.  User can not override this setting. |
 | ``no_nolidsuspend``                          | Revert the effect of ``nolidsuspend``. |
+| ``smartboard``                               | Use smartboard software on this host (use smartboard licens se). |
+| ``no_smartboard``                            | Revert the effect of ``smartboard``. |
