@@ -37,8 +37,8 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``greeter_background_mode:random``           | Set random login screen wallpaper from the folder ``/usr/share/backgrounds/puavo-greeter`` |
 | ``greeter_background_mode:dynamic``          | Set dynamic login screen wallpaper defined by the tag greeter_background |
 | ``greeter_background:FILEPATH``              | Set path to wallpaper image file (inside the folder ``/usr/share/backgrouds/puavo-greeter``) |
+| ``greeter_background_firstlogin:FILEPATH``   | Set path to wallpaper image file (inside the folder ``/usr/share/backgrouds/puavo-greeter``), but this is effective only when no logins have been done on this host (overrides ``greeter_background`` on first login). ((In some old versions this tag was named ``greeter_firstlogin_background:FILEPATH``, this is deprecated.)). |
 | ``greeter_background_random_subdir:DIRPATH`` | Set path to the folder with wallpaper images to be shown randomly. ``DIRPATH`` is a path under the folder ``/usr/share/backgrounds/puavo-greeter``.  |
-| ``greeter_firstlogin_background:FILEPATH``   | Set path to wallpaper image file (inside the folder ``/usr/share/backgrouds/puavo-greeter``), but this is effective only when no logins have been done on this host (overrides ``greeter_background`` on first login). |
 | ``desktop_background:FILEPATH``              | Set path to default desktop wallpaper image file (inside the folder ``/usr/share/backgrounds``) |
 | ``force_puavo_xrandr``                       | Forces the xrandr display settings set to the specific device. This will prevent ``gnome-settings-daemon`` from operation.   |
 | ``no_force_puavo_xrandr``                    | Opposite behaviour to the tag ``force_puavo_xrandr``. |
