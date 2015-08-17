@@ -54,3 +54,7 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``no_nolidsuspend``                          | Revert the effect of ``nolidsuspend``. |
 | ``smartboard``                               | Use smartboard software on this host (use smartboard license). |
 | ``no_smartboard``                            | Revert the effect of ``smartboard``. |
+| ``remove_rt2800usb_at_shutdown``             | Remove ``rt2800usb``-kernel module at shutdown time (workarounds some kernel bugs). |
+| ``no_remove_rt2800usb_at_shutdown``          | Revert the effect of ``remove_rt2800usb_at_shutdown``. |
+| ``noremoteassistanceapplet``                 | Do not run ``puavo-remote-assistance-applet``. |
+| ``no_noremoteassistanceapplet``              | Revert the effect of ``noremoteassistanceapplet``. |
