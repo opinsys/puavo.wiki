@@ -58,3 +58,5 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``no_remove_rt2800usb_at_shutdown``          | Revert the effect of ``remove_rt2800usb_at_shutdown``. |
 | ``noremoteassistanceapplet``                 | Do not run ``puavo-remote-assistance-applet``. |
 | ``no_noremoteassistanceapplet``              | Revert the effect of ``noremoteassistanceapplet``. |
+| ``nokeyboard``                               | Activate functionality so that device can be used without a keyboard (show virtual keyboard, maybe other things). |
+| ``no_nokeyboard``                            | Revert the effect of ``nokeyboard``. |
