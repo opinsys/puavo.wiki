@@ -11,8 +11,7 @@ Kernel parameters can be set via Puavo device settings to all device types excep
 | ``acpi=force`` ``via-rhine.avoid_D3=1`` | Epatec etc-3800	  | Fixes problems with shutdown and pxe boot after device reboot.    |
 | ``reboot=b``                        | Dell Optiplex 780     | Fixes the problem with software reboot                            |
 | ``modprobe.blacklist=ath9k``        | Zotac ID11 & ID12     | Inactivate internal wifi chip.                                    |
-| ``modprobe.blacklist=r8168`` | (some devices) | Do not use r8168 (wired network) module, use r8169 instead. |
-| ``modprobe.blacklist=r8169`` | (some devices) | Do not use r8169 (wired network) module, use r8168 instead. |
+| ``modprobe.blacklist=r8169`` | (some devices) | Do not use the r8169 (wired network driver) module, use r8168 instead (r8168 is normally blacklisted). |
 
 
 
