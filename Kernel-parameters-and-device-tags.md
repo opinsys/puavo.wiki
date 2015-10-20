@@ -62,3 +62,4 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``no_noremoteassistanceapplet``              | Revert the effect of ``noremoteassistanceapplet``. |
 | ``nokeyboard``                               | Activate functionality so that device can be used without a keyboard (show virtual keyboard, maybe other things). |
 | ``no_nokeyboard``                            | Revert the effect of ``nokeyboard``. |
+| ``no-wifi-powersave``                        | Disables power save for wifi interfaces. |
