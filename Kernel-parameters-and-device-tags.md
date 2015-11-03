@@ -63,3 +63,7 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``nokeyboard``                               | Activate functionality so that device can be used without a keyboard (show virtual keyboard, maybe other things). |
 | ``no_nokeyboard``                            | Revert the effect of ``nokeyboard``. |
 | ``no-wifi-powersave``                        | Disables power save for wifi interfaces. |
+| ``edgers_mesa_dri``                          | Use some mesa-dri-packages from xorg-edgers. |
+| ``no_edgers_mesa_dri``                       | Revert the effect of ``edgers_mesa_dri``. |
+| ``trusty_xorg_drivers``                      | Use the default Ubuntu Trusty Xorg-drivers. |
+| ``no_trusty_xorg_drivers``                   | Revert the effect of ``trusty_xorg_drivers``. |
