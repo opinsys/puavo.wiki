@@ -67,3 +67,5 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``no_edgers_mesa_dri``                       | Revert the effect of ``edgers_mesa_dri``. |
 | ``trusty_xorg_drivers``                      | Use the default Ubuntu Trusty Xorg-drivers. |
 | ``no_trusty_xorg_drivers``                   | Revert the effect of ``trusty_xorg_drivers``. |
+| ``no_blacklist_yenta_socket``                | Do not blacklist "yenta_socket"-module. |
+| ``no_no_blacklist_yenta_socket``             | Revert the effect of ``no_blacklist_yenta_socket``. |
