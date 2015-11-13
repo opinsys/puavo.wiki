@@ -69,3 +69,6 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``no_trusty_xorg_drivers``                   | Revert the effect of ``trusty_xorg_drivers``. |
 | ``no_blacklist_yenta_socket``                | Do not blacklist "yenta_socket"-module. |
 | ``no_no_blacklist_yenta_socket``             | Revert the effect of ``no_blacklist_yenta_socket``. |
+| ``keep_system_service:SERVICE_NAME``         | Do not remove system SERVICE_NAME by default. |
+| ``rm_session_service:SERVICE_NAME``          | Remove desktop session service SERVICE_NAME. |
+| ``rm_system_service:SERVICE_NAME``           | Remove system service SERVICE_NAME. |
