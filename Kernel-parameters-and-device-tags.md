@@ -72,3 +72,4 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``keep_system_service:SERVICE_NAME``         | Do not remove system SERVICE_NAME by default. |
 | ``rm_session_service:SERVICE_NAME``          | Remove desktop session service SERVICE_NAME. |
 | ``rm_system_service:SERVICE_NAME``           | Remove system service SERVICE_NAME. |
+| ``force_release_keys:KEYLIST``               | Tell the kernel to force release of some keys on a keyboard.  KEYLIST is a comma-separated list of keys.  An example to fix some Lenovo Thinkpad volume keys: ``force_release_keys:a0,ae,b0`` |
