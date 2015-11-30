@@ -1,0 +1,37 @@
+===========================
+ HowTo: Test WLAN Adapters
+===========================
+
+Basic test
+==========
+
+1. Plug in the WLAN adapter.
+
+2. Wait until puavo-wlanap is started.
+
+3. Place your station close to the accesspoint.
+
+4. Run ``puavo-wlanap-test`` and **follow its instructions** to gather basic
+   performance test results:
+
+   1. Connect to the accesspoint.
+   2. Run bidirectional iperf test.
+
+5. Save the test report.
+
+6. Repeat the test couple of times to minimize the effect of temporary
+   conditions (e.g. channel utilization, physical channel conditions,
+   etc.).
+
+Test parameters
+===============
+
+- band
+- channel
+- station
+
+Repeat tests using different parameters to find	out how the test setup
+(e.g. channel utilization, station capabilities, etc.) affects the test
+results.
+
+TODO: make puavo-wlanap support manual channel selection
