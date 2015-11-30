@@ -35,4 +35,5 @@ Repeat tests using different parameters to find	out how the test setup
 results.
 
 TODO: make puavo-wlanap support manual channel selection
+
 TODO: make puavo-wlanap-test support test repeating
