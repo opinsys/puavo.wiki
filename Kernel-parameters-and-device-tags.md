@@ -74,3 +74,4 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``rm_system_service:SERVICE_NAME``           | Remove system service SERVICE_NAME. |
 | ``force_release_keys:KEYLIST``               | Tell the kernel to force release of some keys on a keyboard.  KEYLIST is a comma-separated list of keys.  An example to fix some Lenovo Thinkpad volume keys: ``force_release_keys:a0,ae,b0`` |
 | ``dconf_scaling_factor:NUM``                 | Set dconf-scaling-factor to NUM, where NUM is typically 0 or 1, but might be some other non-negative integer. |
+| ``hitachicalib:NUM1:NUM2:NUM3:NUM4``         | Set xinput_calibrator values for Hitachi Projectors. |
