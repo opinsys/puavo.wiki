@@ -71,7 +71,11 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``rm_system_service:SERVICE_NAME``           | Remove system service SERVICE_NAME. |
 | ``smartboard``                               | Use smartboard software on this host (use smartboard license). |
 | ``trusty_xorg_drivers``                      | Use the default Ubuntu Trusty Xorg-drivers. |
-| ``txpower5:VALUE``                           | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for 5GHz frequencies.     |
-| ``txpower:VALUE``                            | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for **all** frequencies.  |
 | ``use_remotemounts``                         | Mount homedir and shared folders from the boot server to the laptop. Even if ``no_use_remotemounts`` is defined, only in images after 29.1.2015 | 
 | ``use_sharedir_mounts``                      | Mount homedir and shared folders from the boot server to the laptop. |
+| ``wlanap_channels:CH[:CH]...``                            | Manual channel selection. Radios will be tuned to given channels. If the list has fewer channels than the host has radios, leftover radios will use automatic channel selection. |
+| ``wlanap_reconf_interval:SECONDS``                            | Make ``puavo-wlanap`` reconfigure itself (i.e. fetch tags etc. from Puavo and apply new values) once per every ``SECONDS``.  |
+| ``wlanap_report_interval:SECONDS``                            | Make ``puavo-wlanap`` report its status to the controller once per every ``SECONDS``.  |
+| ``wlanap_tx_power:VALUE``                            | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for **all** frequencies.  |
+| ``wlanap_tx_power_2g:VALUE``                           | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for 2.4GHz frequencies. Has precedence over ``wlanap_tx_power`` tag. |
+| ``wlanap_tx_power_5g:VALUE``                           | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for 5GHz frequencies. Has precedence over ``wlanap_tx_power`` tag.    |
