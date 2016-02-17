@@ -79,3 +79,4 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``wlanap_tx_power:VALUE``                            | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for **all** frequencies.  |
 | ``wlanap_tx_power_2g:VALUE``                           | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for 2.4GHz frequencies. Has precedence over ``wlanap_tx_power`` tag. |
 | ``wlanap_tx_power_5g:VALUE``                           | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for 5GHz frequencies. Has precedence over ``wlanap_tx_power`` tag.    |
+| ``xbacklight:VALUE`` | ``VALUE ∊ {0..100}}``. Set display backlight brightness to defined percentage value. |
