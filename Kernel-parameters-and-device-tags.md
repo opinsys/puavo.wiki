@@ -76,9 +76,9 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``wlanap_channels:CH[:CH]...``                            | Manual channel selection. Radios will be tuned to given channels. If the list has fewer channels than the host has radios, leftover radios will use automatic channel selection. |
 | ``wlanap_reconf_interval:SECONDS``                            | Make ``puavo-wlanap`` reconfigure itself (i.e. fetch tags etc. from Puavo and apply new values) once per every ``SECONDS``.  |
 | ``wlanap_report_interval:SECONDS``                            | Make ``puavo-wlanap`` report its status to the controller once per every ``SECONDS``.  |
-| ``wlanap_tx_power:VALUE``                            | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for **all** frequencies.  |
-| ``wlanap_tx_power_2g:VALUE``                           | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for 2.4GHz frequencies. Has precedence over ``wlanap_tx_power`` tag. |
-| ``wlanap_tx_power_5g:VALUE``                           | ``VALUE ∊ {0..20}``. Set WiFi base station transmit power (dBm) for 5GHz frequencies. Has precedence over ``wlanap_tx_power`` tag.    |
-| ``wlanap_rssi_kick_interval:VALUE``                           | ``VALUE ∊ {0..INF} seconds``. Defines how often stations with low RSSI will be kicked. VALUE is seconds.   |
+| ``wlanap_tx_power:VALUE``                            | ``VALUE ∊ {0..20} dBm``. Set WiFi base station transmit power (dBm) for **all** frequencies.  |
+| ``wlanap_tx_power_2g:VALUE``                           | ``VALUE ∊ {0..20} dBm``. Set WiFi base station transmit power (dBm) for 2.4GHz frequencies. Has precedence over ``wlanap_tx_power`` tag. |
+| ``wlanap_tx_power_5g:VALUE``                           | ``VALUE ∊ {0..20} dBm``. Set WiFi base station transmit power (dBm) for 5GHz frequencies. Has precedence over ``wlanap_tx_power`` tag.    |
+| ``wlanap_rssi_kick_interval:VALUE``                           | ``VALUE ∊ {0..INF} seconds``. Defines how often stations with low RSSI will be kicked.   |
 | ``wlanap_rssi_kick_threshold:VALUE``                           | ``VALUE ∊ {-99..-1} dBm``. Kick stations with RSSI lower than VALUE. |
 | ``xbacklight:VALUE`` | ``VALUE ∊ {0..100}``. Set display backlight brightness to defined percentage value. |
