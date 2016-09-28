@@ -82,3 +82,5 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``wlanap_rssi_kick_interval:VALUE``                           | ``VALUE ∊ {0..INF} seconds``. Defines how often stations with low RSSI will be kicked.   |
 | ``wlanap_rssi_kick_threshold:VALUE``                           | ``VALUE ∊ {-99..-1} dBm``. Kick stations with RSSI lower than VALUE. |
 | ``xbacklight:VALUE`` | ``VALUE ∊ {0..100}``. Set display backlight brightness to defined percentage value. |
+| ``autopoweron`` | Wake-on-LAN at 07:30 local time. |
+| ``no_autopoweron`` | Revert the effect of ``autopoweron``. |
