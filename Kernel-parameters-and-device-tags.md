@@ -22,6 +22,7 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | Tag                                          | Functionality |
 |----------------------------------------------|----------------|
 | ``autopilot:MODE:USERNAME:PASSWORD``         | ``MODE  ∊ {stress, smoke}``. Set device to login automatically with a specified user account into a given test mode. |
+| ``blacklist_bcmwl``                          | Blacklist the closed Broadcom wireless driver (``bcmwl``). |
 | ``dconf_scaling_factor:NUM``                 | Set dconf-scaling-factor to NUM, where NUM is typically 0 or 1, but might be some other non-negative integer. |
 | ``default_xsession:NAME``                    | Set the default xsession to ``NAME``, which must be the basename of one of the ``.desktop`` files in ``/usr/share/xsessions`` directory. |
 | ``desktop_background:FILEPATH``              | Set path to default desktop wallpaper image file (inside the folder ``/usr/share/backgrounds``) |
@@ -48,6 +49,7 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``no-disable-acpi-wakeup``                   | Opposite behaviour to the ``no-disable-acpi-wakeup`` tag | 
 | ``no-intel-backlight``                       | | 
 | ``no-wifi-powersave``                        | Disables power save for wifi interfaces. |
+| ``no_blacklist_bcmwl``                       | Do not blacklist the closed Broadcom wireless driver (``bcmwl``). |
 | ``no_blacklist_yenta_socket``                | Do not blacklist "yenta_socket"-module. |
 | ``no_edgers_mesa_dri``                       | Revert the effect of ``edgers_mesa_dri``. |
 | ``no_force_puavo_xrandr``                    | Opposite behaviour to the tag ``force_puavo_xrandr``. |
