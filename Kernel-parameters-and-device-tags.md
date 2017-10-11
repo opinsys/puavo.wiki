@@ -75,6 +75,7 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``trusty_xorg_drivers``                      | Use the default Ubuntu Trusty Xorg-drivers. |
 | ``use_remotemounts``                         | Mount homedir and shared folders from the boot server to the laptop. Even if ``no_use_remotemounts`` is defined, only in images after 29.1.2015 | 
 | ``use_sharedir_mounts``                      | Mount homedir and shared folders from the boot server to the laptop. |
+| ``webkiosk``                                 | Set device to a "webkiosk"-mode. |
 | ``wlanap_channels:CH[:CH]...``                            | Manual channel selection. Radios will be tuned to given channels. If the list has fewer channels than the host has radios, leftover radios will use automatic channel selection. |
 | ``wlanap_reconf_interval:SECONDS``                            | Make ``puavo-wlanap`` reconfigure itself (i.e. fetch tags etc. from Puavo and apply new values) once per every ``SECONDS``.  |
 | ``wlanap_report_interval:SECONDS``                            | Make ``puavo-wlanap`` report its status to the controller once per every ``SECONDS``.  |
