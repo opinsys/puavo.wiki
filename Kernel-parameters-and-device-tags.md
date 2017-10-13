@@ -73,6 +73,7 @@ Tags can be set via Puavo device settings to all device types other than boot se
 | ``rm_system_service:SERVICE_NAME``           | Remove system service SERVICE_NAME. |
 | ``smartboard``                               | Use smartboard software on this host (use smartboard license). |
 | ``trusty_xorg_drivers``                      | Use the default Ubuntu Trusty Xorg-drivers. |
+| ``use_puavo_printer_permissions``            | Configure printers according to settings in Puavo.  Default on fatclients, but with this tag also applies on laptops. |
 | ``use_remotemounts``                         | Mount homedir and shared folders from the boot server to the laptop. Even if ``no_use_remotemounts`` is defined, only in images after 29.1.2015 | 
 | ``use_sharedir_mounts``                      | Mount homedir and shared folders from the boot server to the laptop. |
 | ``webkiosk``                                 | Set device to a "webkiosk"-mode. |
